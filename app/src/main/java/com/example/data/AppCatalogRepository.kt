@@ -8,6 +8,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
 import android.graphics.drawable.Drawable
 import android.net.Uri
+import android.os.Build
 import android.provider.Settings
 import android.speech.RecognizerIntent
 import com.example.data.local.AppMetaDao
@@ -130,16 +131,30 @@ class AppCatalogRepository(
     }
 
   private fun queryActivitiesCompat(intent: Intent): List<ResolveInfo> =
-    runCatching { pm.queryIntentActivities(intent, PackageManager.ResolveInfoFlags.of(0L)) }
+    runCatching {
+      if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        pm.queryIntentActivities(intent, PackageManager.ResolveInfoFlags.of(0L))
+      } else {
+        @Suppress("DEPRECATION")
+        pm.queryIntentActivities(intent, 0)
+      }
+    }
       .getOrDefault(emptyList())
 
   private fun buildRawInfo(info: ResolveInfo, isTvNative: Boolean): RawAppInfo {
     val activityInfo = info.activityInfo
     val pkg = activityInfo.packageName
     val appInfo = activityInfo.applicationInfo
-    val label = info.loadLabel(pm)?.toString()?.trim().takeUnless { it.isNullOrBlank() } ?: pkg
+    val label = info.loadLabel(pm).toString().trim().ifBlank { pkg }
     val versionName =
-      runCatching { pm.getPackageInfo(pkg, PackageManager.PackageInfoFlags.of(0L)).versionName }
+      runCatching {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+          pm.getPackageInfo(pkg, PackageManager.PackageInfoFlags.of(0L)).versionName
+        } else {
+          @Suppress("DEPRECATION")
+          pm.getPackageInfo(pkg, 0).versionName
+        }
+      }
         .getOrNull()
         .orEmpty()
         .ifBlank { "1.0" }

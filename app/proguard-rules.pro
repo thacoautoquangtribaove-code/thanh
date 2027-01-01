@@ -1,4 +1,4 @@
-# R8 optimization and keep rules for Lumia TV (Android 14 / ARMv7)
+# R8 optimization and keep rules for Lumia TV (Android 12-14 / ARMv7)
 
 # Keep Application and AccessibilityService entry points referenced by AndroidManifest.xml
 -keep class com.example.LumiaTvApplication { *; }
