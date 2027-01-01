@@ -1,0 +1,6 @@
+{
+  "name": "Lumia TV",
+  "description": "Trình khởi chạy Android TV tối giản, hỗ trợ điều khiển D-pad, quản lý danh mục ứng dụng, hình nền tùy biến và cài đặt nhanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

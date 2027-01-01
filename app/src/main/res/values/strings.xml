@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">Lumia TV</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Chào buổi sáng</string>
+    <string name="greeting_afternoon">Chào buổi chiều</string>
+    <string name="greeting_evening">Chào buổi tối</string>
+    <string name="greeting_night">Chúc ngủ ngon</string>
+
+    <!-- Top bar & status -->
+    <string name="status_wifi">Wi-Fi</string>
+    <string name="status_ethernet">Ethernet</string>
+    <string name="status_offline">Ngoại tuyến</string>
+    <string name="cd_search_apps">Tìm kiếm ứng dụng</string>
+    <string name="cd_refresh_apps">Làm mới danh sách ứng dụng</string>
+    <string name="cd_open_settings">Mở cài đặt launcher</string>
+    <string name="cd_network_status">Trạng thái mạng, nhấn để mở cài đặt Wi-Fi</string>
+    <string name="cd_app_options">Tùy chọn ứng dụng</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_clear_search">Xóa từ khóa</string>
+    <string name="cd_wallpaper_preview">Xem trước hình nền</string>
+    <string name="cd_lumia_logo">Biểu tượng Lumia TV</string>
+    <string name="cd_close">Đóng</string>
+
+    <!-- Hero & actions -->
+    <string name="action_launch">Mở ngay</string>
+    <string name="action_options">Tùy chọn</string>
+    <string name="action_pin">Ghim</string>
+    <string name="action_unpin">Bỏ ghim</string>
+    <string name="action_move_left">Dịch sang trái</string>
+    <string name="action_move_right">Dịch sang phải</string>
+    <string name="action_change_category">Đổi danh mục</string>
+    <string name="action_hide_app">Ẩn ứng dụng</string>
+    <string name="action_restore_app">Hiện lại</string>
+    <string name="action_app_info">Thông tin ứng dụng</string>
+    <string name="action_uninstall">Gỡ cài đặt</string>
+    <string name="action_clear_filter">Xóa bộ lọc</string>
+    <string name="action_restore_all">Hiện tất cả</string>
+    <string name="action_pick_photo">Chọn ảnh từ thiết bị</string>
+    <string name="action_set_default_home">Đặt làm màn hình chính</string>
+
+    <!-- Categories -->
+    <string name="section_favorites">Ứng dụng yêu thích</string>
+    <string name="section_recent">Vừa mở gần đây</string>
+    <string name="section_all">Tất cả ứng dụng</string>
+    <string name="category_media">Phim &amp; TV</string>
+    <string name="category_games">Trò chơi</string>
+    <string name="category_music">Nhạc &amp; Âm thanh</string>
+    <string name="category_tools">Tiện ích &amp; Công cụ</string>
+    <string name="category_system">Hệ thống</string>
+    <string name="category_all_chip">Tất cả</string>
+
+    <!-- Badges & metadata -->
+    <string name="badge_tv">TV</string>
+    <string name="badge_mobile">Di động</string>
+    <string name="badge_pinned">Đã ghim</string>
+    <string name="hint_remote_tip">Nhấn OK để mở · Giữ hoặc Menu để tùy chọn</string>
+    <string name="meta_version">Phiên bản %1$s</string>
+    <string name="meta_launches">%1$d lần mở</string>
+    <string name="meta_never_opened">Chưa mở từ launcher</string>
+    <string name="meta_app_count">%1$d ứng dụng</string>
+
+    <!-- Search -->
+    <string name="search_title">Tìm ứng dụng</string>
+    <string name="search_placeholder">Nhập tên ứng dụng hoặc gói…</string>
+    <string name="search_empty_title">Không tìm thấy ứng dụng</string>
+    <string name="search_empty_desc">Hãy thử từ khóa khác hoặc xóa bộ lọc danh mục.</string>
+
+    <!-- Empty states & errors -->
+    <string name="empty_favorites_title">Chưa có ứng dụng yêu thích</string>
+    <string name="empty_favorites_desc">Giữ OK hoặc nhấn biểu tượng tùy chọn trên bất kỳ ứng dụng nào để ghim vào đây.</string>
+    <string name="empty_apps_title">Không tìm thấy ứng dụng</string>
+    <string name="empty_apps_desc">Nhấn Làm mới để quét lại các ứng dụng đã cài đặt trên thiết bị.</string>
+    <string name="empty_hidden_title">Không có ứng dụng bị ẩn</string>
+    <string name="empty_hidden_desc">Các ứng dụng bạn ẩn khỏi màn hình chính sẽ xuất hiện tại đây.</string>
+    <string name="error_launch_failed">Không thể mở ứng dụng này.</string>
+    <string name="error_settings_unavailable">Thiết bị không hỗ trợ mục cài đặt này.</string>
+    <string name="error_wallpaper_pick">Không thể lưu ảnh nền đã chọn.</string>
+    <string name="msg_wallpaper_saved">Đã cập nhật hình nền tùy chỉnh.</string>
+    <string name="msg_app_hidden">Đã ẩn %1$s</string>
+    <string name="msg_app_pinned">Đã ghim %1$s vào yêu thích</string>
+    <string name="msg_app_unpinned">Đã bỏ ghim %1$s</string>
+    <string name="msg_apps_refreshed">Đã cập nhật %1$d ứng dụng</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt Lumia TV</string>
+    <string name="settings_subtitle">Tùy chỉnh giao diện, hình nền và lối tắt hệ thống</string>
+    <string name="settings_section_wallpaper">Hình nền</string>
+    <string name="settings_section_appearance">Giao diện &amp; Thẻ ứng dụng</string>
+    <string name="settings_section_clock">Đồng hồ</string>
+    <string name="settings_section_apps">Quản lý ứng dụng</string>
+    <string name="settings_section_system">Lối tắt hệ thống</string>
+    <string name="wallpaper_aurora">Cực quang</string>
+    <string name="wallpaper_cinema">Lụa điện ảnh</string>
+    <string name="wallpaper_dusk">Hoàng hôn</string>
+    <string name="wallpaper_custom">Ảnh riêng</string>
+    <string name="setting_dimmer">Độ tối lớp nền</string>
+    <string name="setting_accent">Màu nhấn tiêu điểm</string>
+    <string name="accent_amber">Vàng điện ảnh</string>
+    <string name="accent_cyan">Xanh băng</string>
+    <string name="accent_emerald">Lục bảo</string>
+    <string name="accent_coral">San hô</string>
+    <string name="setting_card_style">Hình dạng icon ứng dụng</string>
+    <string name="card_style_square">Vuông</string>
+    <string name="card_style_circle">Tròn</string>
+    <string name="card_style_rectangle">Chữ nhật</string>
+    <string name="date_lunar_prefix">Âm lịch</string>
+    <string name="setting_show_labels">Hiển thị tên dưới thẻ</string>
+    <string name="setting_clock_24h">Định dạng 24 giờ</string>
+    <string name="setting_show_seconds">Hiển thị giây</string>
+    <string name="setting_hidden_apps">Ứng dụng đang ẩn</string>
+    <string name="setting_hidden_count">%1$d ứng dụng bị ẩn</string>
+    <string name="system_wifi">Mạng &amp; Wi-Fi</string>
+    <string name="system_display">Hiển thị</string>
+    <string name="system_sound">Âm thanh</string>
+    <string name="system_bluetooth">Bluetooth</string>
+    <string name="system_device">Cài đặt thiết bị</string>
+    <string name="system_default_home">Màn hình chính mặc định</string>
+    <string name="system_default_home_desc">Chọn Lumia TV làm trình khởi chạy mặc định</string>
+
+    <!-- Remote & Google Voice -->
+    <string name="cd_voice_search">Tìm kiếm giọng nói Google Voice</string>
+    <string name="settings_section_remote">Remote HyperOS TV &amp; Google Voice</string>
+    <string name="setting_remote_search_voice">Tự mở Google Voice khi nhấn nút Tìm kiếm</string>
+    <string name="setting_remote_search_voice_desc">Hoạt động ngay khi Lumia TV đang mở (nhận phím Search, Voice Assist, Assist trên remote)</string>
+    <string name="setting_voice_target">Chế độ mở giọng nói</string>
+    <string name="voice_target_google_voice">Google Voice Search</string>
+    <string name="voice_target_google_assistant">Google Assistant</string>
+    <string name="voice_target_in_app">Tìm ứng dụng bằng giọng nói</string>
+    <string name="action_test_voice">Thử gọi Google Voice</string>
+    <string name="action_voice_settings">Cài đặt nhập giọng nói hệ thống</string>
+    <string name="voice_prompt">Hãy nói tên ứng dụng hoặc nội dung cần tìm…</string>
+    <string name="error_voice_unavailable">Thiết bị chưa cài đặt dịch vụ Google Voice Search.</string>
+    <string name="msg_voice_captured">Đã nhận giọng nói: %1$s</string>
+    <string name="remote_compliant_note">Bật dịch vụ Trợ năng Lumia TV để tự gán phím Tìm kiếm trên remote HyperOS TV sang Google Voice ngay cả khi đang mở ứng dụng khác.</string>
+
+    <!-- AccessibilityService -->
+    <string name="accessibility_service_label">Lumia TV · Gán phím remote</string>
+    <string name="accessibility_service_desc">Luôn chạy để bắt phím Tìm kiếm / Voice trên remote HyperOS TV và mở Google Voice Search hoặc Google Assistant. Không đọc nội dung màn hình.</string>
+    <string name="accessibility_status_active">Đang chạy</string>
+    <string name="accessibility_status_inactive">Chưa bật</string>
+    <string name="action_open_accessibility">Mở cài đặt Trợ năng</string>
+    <string name="setting_extra_key">Phím phụ gán thêm (remote)</string>
+    <string name="extra_key_none">Chỉ Search / Voice</string>
+    <string name="extra_key_blue">Phím Xanh dương (Blue)</string>
+    <string name="extra_key_f1">Phím F1</string>
+    <string name="extra_key_f2">Phím F2</string>
+    <string name="extra_key_button_x">Nút X / Gamepad</string>
+
+    <!-- Dock & TV Channels -->
+    <string name="setting_show_channels_dock">Hiện kênh TV trên thanh dock</string>
+    <string name="setting_dock_size">Kích thước thanh dock</string>
+    <string name="dock_size_compact">Gọn</string>
+    <string name="dock_size_medium">Vừa</string>
+    <string name="dock_size_large">Lớn</string>
+    <string name="badge_live">LIVE</string>
+    <string name="badge_channel">KÊNH TV</string>
+    <string name="dock_add_channel">Thêm kênh</string>
+    <string name="dock_all_apps">Tất cả</string>
+    <string name="channels_title">Kênh TV trên dock</string>
+    <string name="channels_subtitle">Quản lý lối tắt kênh truyền hình hiển thị trực tiếp trên thanh dock trượt ngang</string>
+    <string name="action_add_channel">Thêm kênh TV</string>
+    <string name="action_edit_channel">Sửa kênh</string>
+    <string name="action_delete_channel">Xóa kênh</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="channel_name_label">Tên kênh</string>
+    <string name="channel_name_hint">Ví dụ: VTV1 HD, HTV7, FPT…</string>
+    <string name="channel_number_label">Số kênh (tùy chọn)</string>
+    <string name="channel_number_hint">Ví dụ: 1, 3, 10</string>
+    <string name="channel_url_label">Liên kết kênh / Stream (tùy chọn)</string>
+    <string name="channel_url_hint">https://..., http://...m3u8, hoặc deep link</string>
+    <string name="channel_app_label">Hoặc mở bằng ứng dụng TV đã cài</string>
+    <string name="channel_app_none">Không chọn (mở theo liên kết)</string>
+    <string name="channel_color_label">Màu thẻ kênh</string>
+    <string name="empty_channels_title">Chưa có kênh TV nào</string>
+    <string name="empty_channels_desc">Thêm liên kết stream IPTV/m3u8, deep link hoặc gắn trực tiếp với ứng dụng truyền hình đã cài đặt để hiện trên thanh dock.</string>
+    <string name="error_channel_name_required">Vui lòng nhập tên kênh TV.</string>
+    <string name="error_channel_target_required">Nhập liên kết stream hoặc chọn ứng dụng mở kênh.</string>
+    <string name="error_channel_launch_failed">Không thể mở kênh TV này.</string>
+    <string name="msg_channel_saved">Đã lưu kênh %1$s</string>
+    <string name="msg_channel_deleted">Đã xóa kênh %1$s</string>
+    <string name="cd_channels">Quản lý kênh TV</string>
+    <string name="hint_dock_tip">Trượt ngang · OK mở · Giữ / Menu để tùy chọn</string>
+
+    <!-- Quick Settings Panel -->
+    <string name="qs_title">Cài đặt nhanh</string>
+    <string name="qs_voice">Voice</string>
+    <string name="qs_search">Tìm</string>
+    <string name="qs_refresh">Làm mới</string>
+    <string name="qs_remote_voice_toggle">Gán Search → Voice</string>
+    <string name="qs_accessibility">Trợ năng remote</string>
+    <string name="qs_all_settings">Tất cả cài đặt</string>
+</resources>
